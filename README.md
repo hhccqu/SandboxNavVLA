@@ -26,7 +26,7 @@ The website includes an author-provided project demonstration video. When adding
 
 ## Video hosting
 
-The page uses the browser's native video player with a relative MP4 source under `docs/assets/`. The source is a fast-start remux of the author-provided H.264/AAC video. Anonymous hosting compatibility depends on the deployed server's handling of MP4 files and must be verified after refreshing its snapshot.
+The page plays the author-provided video as short H.264/AAC MP4 segments under `docs/assets/video-five-sec/`. The host did not honor HTTP byte-range requests, so the full-video slider loads the nearest segment (approximately five-second resolution); the native player controls playback and volume within each segment. `docs/video-segments.json` records durations, and `docs/video-player.js` provides automatic transitions and the full-video timeline. A selectable YouTube URL is provided as an alternative. The original source video remains with the authors, outside this repository. Verify seeking and sound on the deployed anonymous site after refreshing its snapshot.
 
 ## Citation
 

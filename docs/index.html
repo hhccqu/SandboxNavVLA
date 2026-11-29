@@ -18,14 +18,21 @@
   <section id="media">
     <div class="section-head"><p class="eyebrow">04 / EXPERIMENT VIDEOS</p><h2>See the vehicle navigate</h2><p>Watch the SandboxNav-VLA project demonstration below.</p></div>
     <div class="video-frame">
-      <video controls playsinline preload="metadata" aria-label="SandboxNav-VLA project demonstration">
-        <source src="assets/sandbox-driving-demo.mp4" type="video/mp4">
-        Your browser does not support embedded video. <a href="assets/sandbox-driving-demo.mp4">Open the video file</a>.
+      <video id="demo-video" controls playsinline preload="metadata" aria-label="SandboxNav-VLA project demonstration">
+        <source src="assets/video-five-sec/segment-000.mp4" type="video/mp4">
+        Your browser does not support embedded video.
       </video>
     </div>
-    <p class="video-caption"><span>SandboxNav-VLA · Project demonstration</span><a href="assets/sandbox-driving-demo.mp4">Open video directly ↗</a></p>
+    <div class="full-timeline" id="full-timeline" hidden>
+      <label for="full-progress">Full video progress</label>
+      <input id="full-progress" type="range" min="0" max="270" step="0.1" value="0" aria-label="Full video progress">
+      <span id="full-time">0:00 / 4:30</span>
+    </div>
+    <p class="video-caption"><span>Use “Full video progress” to jump across the demonstration (approximately 5-second steps).</span></p>
+    <div class="video-link"><label for="youtube-address">YouTube video link (copy and paste into a new browser tab):</label><input id="youtube-address" type="text" readonly value="https://www.youtube.com/watch?v=n9HuocT_FBs" onclick="this.select()" spellcheck="false"></div>
   </section>
   <section class="citation" id="code"><p class="eyebrow">CODE & CITATION</p><h2>Reproduce and build on the work</h2><p>The repository includes a preliminary selection of source code and evaluation results. Reproduction instructions, configurations, and hardware interfaces are in preparation.</p><a class="button" href="https://anonymous.4open.science/r/SandboxNavVLA-9CE4/">Open the code repository</a></section>
 </main>
 <footer><span>SandboxNav-VLA</span><span>Research project · publication links forthcoming</span></footer>
+<script src="video-player.js" defer></script>
 </body></html>
