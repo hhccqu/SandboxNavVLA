@@ -22,11 +22,11 @@ The project is built on the publicly released [SimLingo](https://github.com/Renz
 
 ## Media and privacy
 
-The website embeds an author-provided [project demonstration video](https://www.youtube.com/watch?v=n9HuocT_FBs). When adding further recordings, retain complete clips for trials represented in aggregate metrics and review faces, voices, school/lab signs, account names, and network/device details. Do not upload raw datasets or logs until consent, ownership, and privacy have been checked.
+The website includes an author-provided project demonstration video. When adding further recordings, retain complete clips for trials represented in aggregate metrics and review faces, voices, school/lab signs, account names, and network/device details. Do not upload raw datasets or logs until consent, ownership, and privacy have been checked.
 
 ## Video hosting
 
-The page enables the YouTube iframe on ordinary web origins. Anonymous GitHub currently serves project pages in an opaque-origin CSP sandbox, whose restrictions also propagate to popups. In that environment the page instead presents a selectable video address for opening manually in a fresh browser tab; it does not attempt to relax the hosting service's sandbox. A first-party video asset would be needed to evaluate an in-page playback alternative for this host.
+The page uses the browser's native video player with a relative MP4 source under `docs/assets/`. The source is a fast-start remux of the author-provided H.264/AAC video. Anonymous hosting compatibility depends on the deployed server's handling of MP4 files and must be verified after refreshing its snapshot.
 
 ## Citation
 
