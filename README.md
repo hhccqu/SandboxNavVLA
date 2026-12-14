@@ -26,7 +26,7 @@ The website includes an author-provided project demonstration video. When adding
 
 ## Video hosting
 
-The demonstration is a single MP4 file with H.264 video and AAC audio at `docs/assets/sandbox-driving-demo.mp4`. The browser provides one timeline for the entire video. For seeking before the download finishes, serve the file with HTTP byte-range support. A selectable YouTube link is available below the player.
+The native player provides one timeline for the full H.264/AAC demonstration. The anonymous host can ignore byte ranges for large files and gives each page an opaque origin. On that host, `docs/demo.js` uses Media Source Extensions to append keyframe-aligned fragments to a single buffer. The fragments in `docs/assets/stream/` are delivered as local classic scripts because cross-origin fetch is unavailable. The full MP4 is also linked directly and is used for normal hosting or if streaming is unavailable. A selectable YouTube link is provided below the player.
 
 ## Citation
 
