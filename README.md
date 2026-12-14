@@ -26,7 +26,7 @@ The website includes an author-provided project demonstration video. When adding
 
 ## Video hosting
 
-The page plays the author-provided video as short H.264/AAC MP4 segments under `docs/assets/video-five-sec/`. The host did not honor HTTP byte-range requests, so the full-video slider loads the nearest segment (approximately five-second resolution); the native player controls playback and volume within each segment. `docs/video-segments.json` records durations, and `docs/video-player.js` provides automatic transitions and the full-video timeline. A selectable YouTube URL is provided as an alternative. The original source video remains with the authors, outside this repository. Verify seeking and sound on the deployed anonymous site after refreshing its snapshot.
+The demonstration is a single MP4 file with H.264 video and AAC audio at `docs/assets/sandbox-driving-demo.mp4`. The browser provides one timeline for the entire video. For seeking before the download finishes, serve the file with HTTP byte-range support. A selectable YouTube link is available below the player.
 
 ## Citation
 
